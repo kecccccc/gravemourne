@@ -9,10 +9,14 @@ A 2D souls-like pixel art action platformer made in **Godot 4.6**.
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Level 1](screenshots/level_1.png) | ![Combat](screenshots/combat.png) |
-| ![Level 2](screenshots/level_2.png) | ![Final boss](screenshots/boss.png) |
+<p align="center">
+  <img src="screenshots/level_1.png" alt="Level 1" width="49%">
+  <img src="screenshots/attack.png" alt="Combat" width="49%">
+</p>
+<p align="center">
+  <img src="screenshots/mini_boss.png" alt="Mini boss" width="49%">
+  <img src="screenshots/final_boss.png" alt="Final boss" width="49%">
+</p>
 
 ## Features
 
