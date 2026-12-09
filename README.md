@@ -64,4 +64,4 @@ assets/      sprites, tilesets, fonts, sounds
 
 Art and sound assets belong to their original creators (itch.io and freesound asset packs).
 
-Made by Marko Mićović as a project for the Faculty of Technical Sciences in Čačak.
+
